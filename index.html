@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Dandin Karaköy — Breakfast, burgers and long evenings · Kılıç Ali Paşa</title>
+<meta name="description" content="Café-restaurant on Kılıç Ali Paşa Mescidi Sokak in Karaköy: Turkish breakfast with tea on the house, menemen, burgers, pizza, shisha, matches on screen and DJ nights. Open from morning until 1–2 at night.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Righteous&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="shared/base.css">
+<style>
+:root{--bg:#fbf6ef;--bg-alt:#f1e6d6;--fg:#2a1d14;--muted:#76624f;--card:#fffaf3;--line:rgba(42,29,20,.12);--accent:#d2561e;--on-accent:#fff;--accent-soft:rgba(210,86,30,.1);--nav-bg:rgba(251,246,239,.92);--nav-fg-top:#fff;--radius:20px;--font-display:'Righteous',system-ui,sans-serif;--font-body:'Nunito',system-ui,sans-serif;--display-weight:400;--display-tracking:0}
+.hero{--hero-overlay:linear-gradient(180deg,rgba(26,14,6,.5),rgba(26,14,6,.05) 40%,rgba(26,14,6,.9))}
+.hero h1{max-width:13ch;font-size:clamp(46px,7vw,100px)}
+.hl-accent{color:var(--accent)}
+.brand b{color:var(--accent)}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feat{border-radius:var(--radius);overflow:hidden;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
+.feat .ph{aspect-ratio:4/3;overflow:hidden}
+.feat .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.feat:hover .ph img{transform:scale(1.06)}
+.feat-body{padding:26px}
+.feat h3{font-size:26px}
+.feat p{color:var(--muted);font-size:15.5px;margin-top:8px}
+.item-name small{display:block;font-weight:500;color:var(--muted);font-size:13.5px}
+.review-feature{--feature-bg:#d2561e;--feature-fg:#fff}
+.chat{--bubble-in:#f3e9da}
+.marquee{background:var(--accent);color:var(--on-accent);border:0}
+.marquee-track span::after{color:var(--on-accent)}
+.hl-accent{color:#ffc27a}
+@media(max-width:960px){.feats{grid-template-columns:1fr}}
+</style>
+</head>
+<body data-phone="905353773757" data-hours='["12:00-01:00", "12:00-01:00", "10:00-01:00", "10:00-01:00", "10:00-02:00", "09:00-02:00", "09:00-02:00"]'>
+
+<header class="nav">
+  <div class="container">
+    <a href="#top" class="brand">Dandin <b>Karaköy</b><small>Karaköy · from breakfast to late</small></a>
+    <nav class="nav-links">
+      <a href="#about" data-i18n="nav.about">The place</a>
+      <a href="#menu" data-i18n="nav.menu">Menu</a>
+      <a href="#reviews" data-i18n="nav.reviews">Reviews</a>
+      <a href="#visit" data-i18n="nav.visit">Find us</a>
+    </nav>
+    <div class="lang"><button data-lang="en">EN</button><button data-lang="tr">TR</button><button data-lang="ru">RU</button><button data-lang="ar">AR</button></div>
+    <a class="btn btn-primary btn-sm btn-nav" data-wa="main"><i data-icon="wa"></i><span data-i18n="cta.main.short">Message us</span></a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-media"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLeEhXiwOonJTQPR-fKUh5y4BJ3r-TW2skZhHkvD6oWDDx8cyhYBr2PFAGslva-OXPBu0sYrn9mrOAZtimvL-y_fnJUP-I9Id0glmnXNq1qEeiXZPVHmvTyarDVMHkZG8sQmySegUC4bzeI=w2200" alt="Tables outside Dandin Karaköy"></div>
+  <div class="container hero-content">
+    <span data-i18n="hero.eyebrow" class="eyebrow">Kılıç Ali Paşa Mescidi Sokak · Karaköy</span>
+    <h1 data-i18n="hero.h1" style="margin-top:20px">Breakfast in the morning, <span class="hl-accent">a burger and a match</span> at night.</h1>
+    <p data-i18n="hero.lead" class="lead">A Karaköy café that changes with the day. Turkish breakfast with tea on the house, lunch outside, then shisha, football on screen and DJ nights upstairs.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" data-wa="main"><i data-icon="wa"></i><span data-i18n="cta.main">Save us a table</span></a>
+      <a class="btn btn-ghost" href="#menu"><span data-i18n="cta.menu">See the menu</span><i data-icon="arrow"></i></a>
+    </div>
+    <div class="hero-meta">
+      <span class="pill"><span class="stars" data-stars="4"></span> 4.1 · <span data-i18n="hero.reviews">722 Google reviews</span></span>
+      <span class="pill"><i data-icon="tea"></i><span data-i18n="hero.pill2">Tea on the house</span></span>
+      <span class="pill" data-status></span>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Turkish breakfast</span><span>Menemen</span><span>Tea on the house</span><span>Dandin burger</span><span>Pizza</span><span>Shisha</span><span>Matches &amp; DJ nights</span><span>Turkish breakfast</span><span>Menemen</span><span>Tea on the house</span><span>Dandin burger</span><span>Pizza</span><span>Shisha</span><span>Matches &amp; DJ nights</span></div></div>
+
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-head reveal"><span data-i18n="about.eyebrow" class="eyebrow">What guests remember</span><h2 data-i18n="about.h2">The tea really is on the house</h2><p data-i18n="about.p">Guests write about Kadir Bey and the team: they find a way with every table, families with kids included, and sometimes bring a plate of baklava.</p></div>
+    <div class="feats"><article class="feat reveal d0"><div class="ph"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLc4jckykuozYTcU0_xb7PWoIwEKoAXi4NMZMTOxJCZjZwJbx7LFrBsowMPYM-EqPikz3-VCd-gqCZ3LbAIPEVb0uKqpMEH6NnifDZjsMpJ6Zx6crstVTSIfRoyOJ3EDeJ2cHfikX7eNk7Y=w900" alt="Turkish breakfast spread" loading="lazy"></div><div class="feat-body"><h3 data-i18n="f.1h">The breakfast</h3><p data-i18n="f.1p">A full spread with eggs, cheeses, olives, pişi, and tea that keeps coming.</p></div></article><article class="feat reveal d1"><div class="ph"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLeP9UQ-qf6rypuFPZYuORV3dI0kbCn_l7fLo6tvdij2FoE2m9X8k1_6zpCuWm5XqeQSXgFRmbWAJom3bAA2J9tFs_IYEcXkSdXNMvHwW1scOKAJ6V2x-Zhsd_y4IX6TLf0n8cl2oQ=w900" alt="Adana plate" loading="lazy"></div><div class="feat-body"><h3 data-i18n="f.2h">The kitchen</h3><p data-i18n="f.2p">Dandin burger, tandoor burger, pizza with a good dough, salads, adana.</p></div></article><article class="feat reveal d2"><div class="ph"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLesT0wBQQ0zEvmjZGOK9dZckQlMYm4yEeEVmMyuNJGrpExCqebTLFmg7EKh-ZDRKfjmKsDTrpuOjdScJQiIkivu7sIXG7xbEXTDVVy8ZCVJVDH2ZtagzChawhI4syUhi4jK1WZwU06Ks0qG=w900" alt="Upstairs seating" loading="lazy"></div><div class="feat-body"><h3 data-i18n="f.3h">Upstairs</h3><p data-i18n="f.3p">Cozy seats upstairs, nice when it rains. Matches on screen and DJ nights.</p></div></article></div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container chat-wrap">
+    <div class="section-head reveal"><span data-i18n="chat.eyebrow" class="eyebrow">Before you come</span><h2 data-i18n="chat.h2">What people ask us</h2><p data-i18n="chat.p">The usual questions, answered the way we'd answer on WhatsApp.</p></div>
+    <div class="chat reveal d2">
+      <div class="chat-head"><span class="av">DK</span><div><b>Dandin Karaköy</b><small data-i18n="chat.st">on WhatsApp</small></div></div>
+      <div class="chat-body"><div class="msg in"><span data-i18n="q1">Until what time is breakfast?</span><i>09:20</i></div><div class="msg out"><span data-i18n="a1">Message us before you come and we'll tell you. Weekends we open at 9.</span><i>09:21</i></div><div class="msg in"><span data-i18n="q2">Can we come with kids?</span><i>13:10</i></div><div class="msg out"><span data-i18n="a2">Of course. Families come often, and there's plenty on the menu for children.</span><i>13:11</i></div><div class="msg in"><span data-i18n="q3">Are you showing the match tonight?</span><i>19:40</i></div><div class="msg out"><span data-i18n="a3">Tell us which one, we'll confirm and keep you a table facing the screen.</span><i>19:41</i></div><div class="msg in"><span data-i18n="q4">Do you have shisha?</span><i>22:05</i></div><div class="msg out"><span data-i18n="a4">Yes. Tell us when you book.</span><i>22:06</i></div></div>
+      <div class="chat-foot"><span data-i18n="chat.foot">Your question…</span><a class="btn btn-wa btn-sm" data-wa="main"><i data-icon="wa"></i><span data-i18n="chat.send">Ask on WhatsApp</span></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="menu">
+  <div class="container" data-tabs>
+    <div class="section-head reveal"><span data-i18n="menu.eyebrow" class="eyebrow">Menu</span><h2 data-i18n="menu.h2">From breakfast to late</h2><p data-i18n="menu.p">Prices are on the menu at the table. Ask on WhatsApp and we'll send it over.</p></div>
+    <div class="tabs reveal"><button class="tab active" data-tab="m0">Breakfast</button><button class="tab" data-tab="m1">Kitchen</button><button class="tab" data-tab="m2">Drinks &amp; more</button></div>
+    <div class="panel active" data-panel="m0"><div class="item"><div class="item-top"><span class="item-name">Serpme kahvaltı<small>Turkish breakfast spread</small></span></div><p class="item-desc">Tea on the house.</p></div><div class="item"><div class="item-top"><span class="item-name">Menemen<small>Eggs with tomato &amp; pepper</small></span></div></div><div class="item"><div class="item-top"><span class="item-name">Omlet<small></small></span></div></div><div class="item"><div class="item-top"><span class="item-name">Pişi<small>Fried dough</small></span></div></div></div><div class="panel" data-panel="m1"><div class="item"><div class="item-top"><span class="item-name">Dandin burger<small></small></span></div></div><div class="item"><div class="item-top"><span class="item-name">Tandır burger<small></small></span></div></div><div class="item"><div class="item-top"><span class="item-name">Pizza<small></small></span></div></div><div class="item"><div class="item-top"><span class="item-name">Falafel salad<small></small></span></div></div><div class="item"><div class="item-top"><span class="item-name">Tuna salad<small></small></span></div></div><div class="item"><div class="item-top"><span class="item-name">Fries<small></small></span></div></div></div><div class="panel" data-panel="m2"><div class="item"><div class="item-top"><span class="item-name">Türk kahvesi<small>Turkish coffee</small></span></div><p class="item-desc">Often on the house.</p></div><div class="item"><div class="item-top"><span class="item-name">Çay<small>Turkish tea</small></span></div></div><div class="item"><div class="item-top"><span class="item-name">Beer<small></small></span></div></div><div class="item"><div class="item-top"><span class="item-name">Nargile<small>Shisha</small></span></div></div></div>
+    <p class="menu-note"><i data-icon="chat"></i><span data-i18n="menu.note">Tea with breakfast is on the house.</span></p>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <div class="section-head reveal"><span data-i18n="gal.eyebrow" class="eyebrow">Gallery</span><h2 data-i18n="gal.h2">From guests' cameras</h2></div>
+    <div class="gallery reveal" style="columns:3 260px"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLcGX0CFG1ihAV0G_Qv1kbtCDnbzxkxSMcL28hku1sMfjwlscinkKqmFVk9jyLsvO23K0qQbL00eIRlxqGb_ElmGx_IBWkptR_IE-GPYPxSK5tzyXjwUdKePNuMRgtug4l2ioIysNzjvjSbN=w800" alt="Dandin Karaköy" loading="lazy"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLelCXPJpFjh9ctvKoIKzUejyGxwxOHi67s-Cu1PJ2qyVTeW3zUtGB1AzWVDr2AOCzg1Re6ygNRc4ZYt92jN8DFcAxG_A3EA18ZSHI7ApjevKA9QCaZ5KHz0sGHL2wi-r69jWd_gesu54I06=w800" alt="Dandin Karaköy" loading="lazy"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLdHWYa3HCy_Mq8d1eD4eu1hb72nFllvamTY1yWfpEPe06H9LvqKde7QT9IZRzICZZr2BVhx0F56Dxs9u0viEPAdTktTQlOwJ2Fxx1eYloYcPxLXcR7QsviGdOn8VckW3bEOSV2WsWcfel0=w800" alt="Dandin Karaköy" loading="lazy"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLeI1Ld29-K1do0Z1BsDk7dinFfLCTL7-Cp32mi6lChH505U0gWhKeFC4vay2O9ro7LJf6FrOdBLk_ja1uAZ6kYavv07zOuMClCAtPMF_ohZXnksnDUjj2K8tXwklMvAOnJ1zZiT=w800" alt="Dandin Karaköy" loading="lazy"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLcynhLu7u-Z3kUkL3hxDGpuedGBcRBccMf8gpp0fn8brPYQ5TRs5sOew4AlaB26chcsk6tBzS3dp-hICeZbahGHuU97NF7WJYPds3UJApxWc3UDgFvrkqYZ7ZCQPPMlp0CGwEAoYYohukU=w800" alt="Dandin Karaköy" loading="lazy"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfarnfL6YjmMZf0S3ndX7aESoowUHGgb0B1LNX9_SdmmlB9imTeRUAwVVBelfVdzPV3XNgyIm7n_7HSqG_h1kcgObTJqq7eIbctdBHO69P4EMPTIejJBJ-NLCpdJ_c0HZNE4PfmBpAyCA0=w800" alt="Dandin Karaköy" loading="lazy"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLdRiKCUYDjR8UP5wkWpmktth2rZNNqWAl-btrcUOWuPr3UbZHHkVjvPZT7vyso7DFdHa-YSlmAItpdTCOdPOznQLvcPWn6GxBWRwsOdhJWC6S5MQ2qKUANdIBmmwW4s9Sg49TOILYXjzxPD=w800" alt="Dandin Karaköy" loading="lazy"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLe2AFV9fnI4KIRSHNdV2ZS6OU2nkiR5vfaDwqqn7QbuKpRelJ1H3GPdNyFEAnT_E66YBlCAxowSrr0Zm0Oz1bg3qfg_Jl_crU0wF-swHF-89sryIe_1zguJ4h3UQUAfDgkNJmu9Iw=w800" alt="Dandin Karaköy" loading="lazy"><img src="https://lh3.googleusercontent.com/grass-cs/AABkmLdEM-pHAq0BoyOKPJ6un0HnJ-31yHG9LUGyc5Pul2n44A13EnaTin1hUSsosAxn1maeAYIyJP-0kAePJnz1UnNNrpXYY5O2AyE9PkkcFaWtIxAcI70d5cqLSKcaYrTtNo6OQYvv=w800" alt="Dandin Karaköy" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="section" id="reviews">
+  <div class="container">
+    <div class="section-head reveal"><span data-i18n="rev.eyebrow" class="eyebrow">Guests about us</span><h2 data-i18n="rev.h2">“When they said the tea was ikram, it actually was”</h2><p data-i18n="rev.p">Real Google reviews. If a guest wrote in another language, we translated it.</p></div>
+    <div class="reviews-top">
+      <div class="review-feature reveal">
+        <blockquote data-i18n="rv.1">“Had breakfast here on Sunday and was genuinely impressed. What stood out most was the professionalism; in Istanbul that's rarer than it should be. When they said the tea was ikram, it actually was.”</blockquote>
+        <footer><span class="avatar" style="background:rgba(0,0,0,.15);color:inherit">E</span><span>Erdem O.<span class="meta" style="color:inherit;opacity:.8">★★★★★ · <span data-i18n="from.en">Google</span></span></span></footer>
+      </div>
+      <div class="score reveal d2">
+        <div style="display:flex;align-items:center;gap:14px"><span class="score-big">4.1</span><span><span class="stars" data-stars="4"></span><span data-i18n="hero.reviews" class="meta">722 Google reviews</span></span></div>
+        <div class="bars"><div class="bar">5<i><b data-w="100"></b></i>433</div><div class="bar">4<i><b data-w="26"></b></i>112</div><div class="bar">3<i><b data-w="17"></b></i>73</div><div class="bar">2<i><b data-w="9"></b></i>37</div><div class="bar">1<i><b data-w="15"></b></i>67</div></div>
+        <p class="meta" style="margin-bottom:12px" data-i18n="rev.topics">What guests mention most</p>
+        <div class="chips"><span class="chip"><span data-i18n="ch.1">beer</span><em>9</em></span><span class="chip"><span data-i18n="ch.2">menemen</span><em>7</em></span><span class="chip"><span data-i18n="ch.3">Turkish coffee on the house</span><em>7</em></span><span class="chip"><span data-i18n="ch.4">tea on the house</span><em>5</em></span><span class="chip"><span data-i18n="ch.5">burger</span><em>5</em></span><span class="chip"><span data-i18n="ch.6">DJ nights</span><em>3</em></span></div>
+        <a class="g-link" href="https://www.google.com/maps/search/?api=1&query=Dandin%20Karak%C3%B6y" target="_blank" rel="noopener"><i data-icon="google"></i><span data-i18n="rev.all">All reviews on Google</span><i data-icon="arrow"></i></a>
+      </div>
+    </div>
+    <div class="review-grid"><article class="review reveal d0"><div class="stars" data-stars="5"></div><p data-i18n="rv.2">The service was very, very good, we were really happy. <span class="hl">Kadir Bey is very kind and always smiling</span>, we'll definitely come again. Good prices too.</p><footer><span class="avatar">D</span><span>Deniz<span class="meta" data-i18n="from.tr">Google</span></span></footer></article><article class="review reveal d1"><div class="stars" data-stars="5"></div><p data-i18n="rv.3">Very warm welcome, <span class="hl">they found a way with everyone, adults and kids were happy.</span> The food is excellent and the coffee super. They even treated us to baklava.</p><footer><span class="avatar">E</span><span>Elmira I.<span class="meta" data-i18n="from.ru">Google</span></span></footer></article><article class="review reveal d2"><div class="stars" data-stars="4"></div><p data-i18n="rv.4">Kadir Bey was very friendly and did a great job. <span class="hl">We were very happy with the service</span>, and the food tasted good too. We'll gladly come back.</p><footer><span class="avatar">S</span><span>Safat S.<span class="meta" data-i18n="from.de">Google</span></span></footer></article><article class="review reveal d0"><div class="stars" data-stars="5"></div><p data-i18n="rv.5">Very beautiful and calm. <span class="hl">My breakfast was lovely and complete: eggs, cheese, salad…</span> and they gave us the tea as ikram. I'll definitely come back.</p><footer><span class="avatar">H</span><span>Hind A.<span class="meta" data-i18n="from.ar">Google</span></span></footer></article></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="cta-band reveal">
+      <div><h2 data-i18n="cta2.h">Breakfast tomorrow or a match tonight?</h2><p data-i18n="cta2.p">Send the time and how many of you. We'll keep a table.</p></div>
+      <a class="btn" style="background:var(--on-accent);color:var(--accent)" data-wa="group"><i data-icon="wa"></i><span data-i18n="cta.write">Message us</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="visit">
+  <div class="container">
+    <div class="section-head reveal"><span data-i18n="visit.eyebrow" class="eyebrow">Find us</span><h2 data-i18n="visit.h2">Kılıç Ali Paşa Mescidi Sokak 17</h2><p data-i18n="visit.p">In the Karaköy lanes behind the Kılıç Ali Paşa Mosque, a few minutes from Tophane tram stop.</p></div>
+    <div class="visit">
+      <div class="map reveal"><iframe title="Dandin Karaköy on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Dandin%20Karak%C3%B6y%2C%20K%C4%B1l%C4%B1%C3%A7%20Ali%20Pa%C5%9Fa%20Mescidi%20Sk.%2017%2C%20Beyo%C4%9Flu%2C%20%C4%B0stanbul&z=17&output=embed"></iframe></div>
+      <div class="info reveal d2">
+        <h3>Dandin Karaköy</h3>
+        <div class="info-row"><i data-icon="pin"></i><span>Kemankeş Karamustafa Paşa, Kılıç Ali Paşa Mescidi Sk. No:17, 34425 Beyoğlu / İstanbul</span></div>
+        <div class="info-row"><i data-icon="phone"></i><a href="tel:+905353773757" dir="ltr">+90 535 377 37 57</a></div>
+        <div class="info-row"><i data-icon="clock"></i><span data-status></span></div>
+        <table class="hours"><tbody data-hours-table></tbody></table>
+        <div class="btns">
+          <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=Dandin%20Karak%C3%B6y%2C%20K%C4%B1l%C4%B1%C3%A7%20Ali%20Pa%C5%9Fa%20Mescidi%20Sk.%2017%2C%20Beyo%C4%9Flu%2C%20%C4%B0stanbul" target="_blank" rel="noopener"><i data-icon="map"></i><span data-i18n="cta.route">Get directions</span></a>
+          <a class="btn btn-wa btn-sm" data-wa="main"><i data-icon="wa"></i>WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <a href="#top" class="brand">Dandin <b>Karaköy</b><small>Karaköy · from breakfast to late</small></a>
+    <span>© <span data-year></span> Dandin Karaköy · Kılıç Ali Paşa Mescidi Sk. 17, Karaköy</span>
+  </div>
+</footer>
+
+<nav class="mbar">
+  <a href="tel:+905353773757"><i data-icon="phone"></i><span data-i18n="m.call">Call</span></a>
+  <a class="wa" data-wa="main"><i data-icon="wa"></i>WhatsApp</a>
+  <a href="#visit"><i data-icon="pin"></i><span data-i18n="m.map">Map</span></a>
+</nav>
+
+<script src="i18n.js"></script>
+<script src="shared/site.js"></script>
+</body>
+</html>
